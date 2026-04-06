@@ -1,0 +1,1 @@
+SELECT * FROM demo_final_device_data;

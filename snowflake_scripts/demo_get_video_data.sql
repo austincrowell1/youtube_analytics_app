@@ -1,0 +1,20 @@
+SELECT DISTINCT
+    VIDEO_ID as TITLE,
+    FINAL_VIDEO_ID,
+    INSERT_DATE,
+    MODIFY_DATE,
+    MET_DATE,
+    VIDEO_ID,
+    MET_VIEWS,
+    LIKES,
+    DISLIKES,
+    COMMENT_CNT,
+    MINS_WATCHED,
+    SUBS_GAINED,
+    SUBS_LOST,
+    REVENUE,
+    AD_REVENUE,
+    AVG_VIEW_PCT,
+    PUBLISH_DATE
+FROM demo_final_video_data;
+
