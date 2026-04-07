@@ -27,7 +27,7 @@ Most of these functionalities can be run modularly - only exception being that a
     openssl genrsa -aes256 -out snowflake_key.p8
 
     -- converts pkcs1 key to pkcs8 required by Snowflake
-    openssl pkcs8 -topk8 -inform PEM -outform PEM -in snowflake_key.p8 -out         snowflake_key_pkcs8.p8
+    openssl pkcs8 -topk8 -inform PEM -outform PEM -in snowflake_key.p8 -out snowflake_key_pkcs8.p8
 
     -- generates public key
     openssl rsa -in snowflake_key.p8 -pubout -out snowflake_key.pub
@@ -164,6 +164,8 @@ Dashboard demo available on Tableau Public: https://public.tableau.com/views/You
 
 
 Screenshots:
+<img width="1365" height="765" alt="Image" src="https://github.com/user-attachments/assets/9d69fd24-d64e-4171-a860-3b957134aaea" />
+<img width="1361" height="761" alt="Image" src="https://github.com/user-attachments/assets/dbbfd49b-292c-4e94-b966-01bbb80a5cbf" />
 
 
 The dashboard provides:
