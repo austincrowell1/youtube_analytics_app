@@ -19,10 +19,6 @@ fn_run_datetime = curr_dttm.strftime("%Y-%m-%d-%H-%M-%S")
 run_date = curr_dttm.strftime("%Y-%m-%d")
 
 def main(kwargs):
-    """
-    what to do:
-        add setup functionality
-    """
     # setup config vars
     setup = kwargs["setup"]
     update_videos = kwargs["update_videos"]
